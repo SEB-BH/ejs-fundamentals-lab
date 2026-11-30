@@ -64,9 +64,6 @@ Use conditional logic to decide which EJS file to render.
 | `/visit/forest`        | `forest.ejs`       |
 | `/visit/mountain`      | `mountain.ejs`     |
 | `/visit/desert`        | `desert.ejs`       |
-| `/visit/anything-else` | `not-found.ejs`    |
-
-Remember to create a `not-found.ejs` file for locations that do not exist.
 
 ### Choose your difficulty
 
@@ -90,3 +87,7 @@ Be creative! Give each quest a different story or challenge.
 Use your HTML and CSS skills to improve the appearance of your website. You could add images, background colors, fonts and more interesting layouts.
 
 Remember that you can put regular css between `<style>` tags in the head of your html pages.
+
+### **Challenge: Create a 404 page**
+
+Research *splat routes to create a custom 404 page.  Create and render a `not-found.ejs` file for locations that do not exist.

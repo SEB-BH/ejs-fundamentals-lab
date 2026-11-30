@@ -3,7 +3,7 @@
   <span class="subhead">Exercise</span>
 </h1>
 
-## **Part 1: Update your routes**
+## **PART 1: Update your routes**
 
 Create the following files inside your `views` directory:
 
